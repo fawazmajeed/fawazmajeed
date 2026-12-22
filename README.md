@@ -18,4 +18,5 @@ ITSM / ITIL · IT operations · IT governance · project delivery · Cisco Merak
 Small, practical tools from real IT operations: ITSM analytics, AI ticket triage and workflow automation, like a new-joiner onboarding flow that has people ready on day one.
 
 ### Find me
-🌐 [fawazmajeed.in](https://fawazmajeed.in) · 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · ✉️ fawaz.majeed@yahoo.com
+🌐 [fawazmajeed.in](https://fawazmajeed.in) · 💼 [LinkedIn](https://www.linkedin.com/in/fawazmajeed/) 
+✉️ fawaz.majeed@yahoo.com
